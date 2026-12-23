@@ -1,5 +1,11 @@
 # Sydney Airbnb Price Analysis
 
+**Live demo:** https://sydney-airbnb-price-analysis-5ple8i7fj8jtarwudgnjwu.streamlit.app/
+
+**Live demo:** https://sydney-airbnb-price-analysis-5ple8i7fj8jtarwudgnjwu.streamlit.app/
+
+**Live demo:** PASTE-YOUR-APP-LINK-HERE
+
 What drives Airbnb prices in Sydney, and how well can a model predict them?
 
 Data: Inside Airbnb, Sydney listings compiled 16 September 2026 (https://insideairbnb.com/get-the-data/). The data is not included here; download listings.csv.gz and put it in a data/ folder to re-run the notebook.
