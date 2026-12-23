@@ -51,3 +51,11 @@ Cross-validation, predicting the log of the price, and tuning the random forest.
     source .venv/bin/activate
     pip install -r requirements.txt
     jupyter notebook
+
+## Try the app
+A small Streamlit app estimates a nightly price from a listing's details.
+
+    pip install -r requirements.txt
+    streamlit run app.py
+
+The app uses a slightly simpler random forest (average error about $110 on held-out listings). The location is the middle of the chosen area, not an exact address, so treat the estimate as a rough guide.
